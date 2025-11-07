@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+
+    }
+
+
+    body {
+      background-image: linear-gradient(0deg, rgb(91, 230, 158), rgb(23, 129, 243));
+      width: 100%;
+      /* height: 100vh; */
+    }
+
+    .navbar {
+      /* width: 100%; */
+      height: 20px;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      /* background-color: aqua; */
+      align-items: center;
+
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      font-size: 40px;
+      font-family: cursive;
+      font-weight: 700;
+      color: yellow;
+    }
+
+    .navlinks {
+      /* text-decoration: none; */
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+
+    .navlinks a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      font-family: cursive;
+    }
+
+    /* .navlinks a:hover{
+    transition: ;
+    } */
+
+    .nav {
+      width: 70px;
+      height: 40px;
+      border-radius: 10px;
+      font-family: cursive;
+
+    }
+    .nav a {
+      font-size: 10px;
+      color: black;
+    }
+
+
+    .container {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .leftside {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      gap: 40px;
+      width: 50%;
+    }
+
+    .headingtext {
+      font-family: cursive;
+      font-weight: 700;
+      font-size: 30px;
+      color: yellow;
+    }
+
+    .headingpara {
+      color: white;
+    }
+
+    .rightside{
+      
+    }
+
+    .about-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      /* max-width: 1000px; */
+      /* width: 100%; */
+      background: white;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      gap: 30px;
+    }
+
+    .about-left {
+      flex: 1;
+    }
+
+    .about-left h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #0077ff;
+    }
+
+    .about-left p {
+      line-height: 1.7;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .about-right {
+      flex: 1;
+      height: 300px;
+      background-color: #e5e7eb; /* Placeholder color */
+      border-radius: 12px;
+      border: 2px dashed #ccc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #777;
+      font-style: italic;
+    }
+
+    /* Responsive design */
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+      }
+
+      .about-right {
+        width: 100%;
+        height: 250px;
+      }
+
+      .about-left h2 {
+        font-size: 1.7rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .about-left p {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+
+
+</head>
+
+<body>
+
+
+
+
+  <nav class="navbar">
+    <a href="http://">logo
+
+    </a>
+    <ul class="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="#About">About Us</a></li>
+      <li><a href="http://">Services</a></li>
+
+
+    </ul>
+
+    <div class="btn">
+    <button class="nav"><a href="signin.html">Sign In</a></button>
+      <button class="nav"><a href=""></a>login</button>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <div class="leftside">
+      <div class="headingtext">
+        <h1>Hello world</h1>
+      </div>
+      <div class="headingpara">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rerum quod omnis, eligendi alias quaerat vitae
+          fugiat atque ad minima quia recusandae libero esse illum placeat, dicta blanditiis fuga deserunt earum.</p>
+      </div>
+
+    </div>
+
+
+
+    <div class="rightside">
+      <img src="flat-background-earth-day-celebration_23-2150243504-removebg-preview.png" alt="">
+    </div>
+
+  </div>
+
+<section class="about-section" id="About">
+    <div class="about-left">
+      <h2>About Me</h2>
+      <p>
+        Hello! I'm Chander Prakash, a passionate developer with a love for creating
+        interactive and user-friendly web experiences. I enjoy learning new technologies,
+        building projects, and continuously improving my skills. My goal is to make
+        digital solutions that inspire and connect people around the world.
+      </p>
+    </div>
+
+    <div class="about-right">
+      Image Placeholder
+      <!-- You can replace this with: 
+      <img src="your-image.jpg" alt="About Me" style="width:100%; height:100%; object-fit:cover; border-radius:12px;"> -->
+    </div>
+  </section>
+
+
+</body>
+
+</html>
